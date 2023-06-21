@@ -101,97 +101,116 @@ details
 Xbox  
 ![xbox controller](https://github.com/BananaPix4613/Mycelidom/assets/47648503/897c817a-87bc-4d77-8b21-dd1a1dfc91a3)  
 
-A -  
-B -  
-X -  
-Y -  
+A - Jump  
+B - Ability 1  
+X - Ability 2  
+Y - Ability 3  
 
-R-Stick -  
-L-Stick -  
+R-Stick - Aim  
+L-Stick - Move  
 
-R1 -  
-R2 -  
-R3 -  
+R1 - Dash  
+R2 - Attack  
+R3 - Lock-on / Cycle Enemies  
 
-L1 -  
-L2 -  
-L3 -  
+L1 - Weapon Wheel  
+L2 - Block / Parry  
+L3 - Toggle Sprint  
 
-D-Pad -  
+D-Pad - Chant  
 
-Start -  
-Select -  
+Start - Pause  
+Select - Menu  
 
 PlayStation  
 ![playstation controller](https://github.com/BananaPix4613/Mycelidom/assets/47648503/36f24e00-af85-4c25-ac0d-7f11490b83a7)  
 
-A (X) -  
-B (Circle) -  
-X (Square) -  
-Y (Triangle) -  
+A (X) - Jump  
+B (Circle) - Ability 1  
+X (Square) - Ability 2  
+Y (Triangle) - Ability 3  
 
-R-Stick -  
-L-Stick -  
+R-Stick - Aim  
+L-Stick - Move  
 
-R1 -  
-R2 -  
-R3 -  
+R1 - Dash  
+R2 - Attack  
+R3 - Lock-on / Cycle Enemies  
 
-L1 -  
-L2 -  
-L3 -  
+L1 - Weapon Wheel  
+L2 - Block / Parry  
+L3 - Toggle Sprint  
 
-D-Pad -  
+D-Pad - Chant  
 
-Start -  
-Select -  
+Start - Pause  
+Select - Menu  
 
 Switch (Pro)  
 ![switch controller](https://github.com/BananaPix4613/Mycelidom/assets/47648503/bd92efd5-075a-4336-81ac-80973ac0043b)  
 
-B -  
-A -  
-Y -  
-X -  
+B - Jump  
+A - Ability 1  
+Y - Ability 2  
+X - Ability 3  
 
-R-Stick -  
-L-Stick -  
+R-Stick - Aim  
+L-Stick - Move  
 
-R -  
-ZR -  
-R3 -  
+R - Dash  
+ZR - Attack  
+R3 - Lock-on / Cycle Enemies  
 
-L -  
-ZL -  
-L3 -  
+L - Weapon Wheel  
+ZL - Block / Parry  
+L3 - Toggle Sprint  
 
-D-Pad -  
+D-Pad - Chant  
 
-Button (+) -  
-Button (-) -  
+Button (+) - Pause  
+Button (-) - Menu  
 
 Keyboard  
 ![keyboard](https://github.com/BananaPix4613/Mycelidom/assets/47648503/b9948b43-733e-4876-85ed-316568483348)  
 
-keys and junk  
+Space - Jump  
+E - Ability 1  
+R - Ability 2  
+F - Ability 3  
+
+Mouse - Aim  
+WASD - Move  
+
+Ctrl - Dash  
+Left Mouse Button - Attack  
+C - Lock-on / Cycle Enemies
+
+Q - Weapon Wheel  
+Right Mouse Button - Block / Parry  
+Shift - Toggle Sprint  
+
+Arrow Keys - Chant  
+
+Esc - Pause  
+Tab - Menu  
 
 ### Movement
-details  
+Movement is handled in all ordinal and cardinal directions and the base movement speed is paced so that you can traverse areas in reasonable time and have a togglable sprint that used to provide a burst of speed at the cost of stamina. The player can additionally jump to clear small obstacles or gaps. While not aiming in a specific direction, the player direction will face the direction it's moving, otherwise it will face the direction aimed. Different abilities gained in a playthrough can adjust or add entirely new movement choices that can change how a player approaches general traversal of the map, parkour, and evading enemies.  
 
 ### Enemies
-details  
+Enemies will consist of a variety of real life insects, arthropods, mollusks, crustaceans, small mammals and the not so real infected. Enemies may fight the player by themselves or in groups.  
 
 ### Weapons
 details  
 
-### Items
+### Abilities
 details  
 
 ### Systems
 details  
 
 ### AI
-details
+Enemies are unique in this game as they have their individual goals whether it be as simple as finding food and water to survive, caring for a colony, or even curiosity. Enemies are not persistent to areas (unless they are specified as doing so) and will wander and move.  
 
 ### UI and HUD
 details
