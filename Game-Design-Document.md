@@ -6,7 +6,7 @@
 * Exploration - The world is expansive to give the player something new to discover around every corner of every region. The player is never told explicitly where to go. The player's own exploration and discovery of the land and new abilities will guide the player through the game.
 * Choice - The player is given increasing variety and options for how they take on challenges throughout the progress of the game. There is no single solution to a combat encounter and puzzles may have multiple solutions.
 * Reactive World - The inhabitants of this world have goals outside the control of the player and pursue them regardless of the player's actions. If the player gets in the way of those goals, the inhabitants will take action. Additionally, non-player characters aren't simply there for conversation and running shops, they respond to your accomplishments and have goals of their own.
-* Engaging and Immersive Story - The story is never explicitly told to the player in full, keeping the player on their toes not knowing everything off the bat. The player knows just as much as the non-player characters tell them about. The player may find journal entries or witness environmental story telling that may expand on what they have been told and they will slowly uncover the secrets of the ancient civilization and the origins of the infection that wrecks havoc on the land.
+* Engaging and Immersive Story - The story is never explicitly told to the player in full, keeping the player in the dark just enough to pique their interest. The player will passively gain enough knowledge to understand a surface understanding but the player may seek more information through NPC conversation, journal entries or witness environmental story telling. Through this they can discover just how involved with the story they really are.
 
 ## Core Gameplay Mechanics Brief
 * Spore Absorption - spores can be stat upgrade items, charm type upgrades/abilities, or key abilities that can be gained throughout a playthrough.
@@ -25,10 +25,9 @@ Paid Alpha/Beta/Final
 Link to monetization document: <Link to Monetization Document>  
 /How do you plan to monetize the game?/  
 
-## Project Scope
-Game Time Scale very good question  
-Cost? /How much will it cost?/  
-Time Scale /How long will it take to make this game?/  
+## Project Scope (Needs more thought)
+Cost?  
+Time Scale?  
 
 ## Team Size of X
 
@@ -47,7 +46,9 @@ Team Member Name>
 > Cost to employ them full time or part time  
 
 /List as many core team members as you need to/  
+
 ### Art Team
+
 Team Member Name
 > /What does he/she do?/
 > Cost to employ them full time or part time
@@ -59,23 +60,24 @@ Team Member Name
 /List as many marketing team members as you need to/
 
 Licenses / Hardware / Other Costs Current are all free  
-Total Costs with breakdown
+Total Costs with breakdown  
+
 ## Influences (Brief)
 Hollow Knight  
-> Game  
-> Primary example of what makes a perfect indie metroidvania game.  
+> Video Game  
+> Primary example of what makes a perfect indie metroidvania game. It has a phenomenal story that is never fully explained to the player. The pacing and mechanics of the game make it a very fun experience with the variety of abilities that can be unlocked and charms that can be used. Additionally, Hollow Knight's soul mechanic is very similar to the nutrition mechanic.  
 
 Grounded  
-> Game  
-> Setting is a mini scale environment which is very similar to our own. Parry and blocking mechanics are very similar to our vision.  
+> Video Game  
+> Setting is a mini scale environment which is very similar to our own. Parry and blocking mechanics are very similar to our vision. Behavior of enemies in game can be useful to examine.  
 
-The Legend of Zelda: Spirit Tracks and Phantom Hourglass  
-> Game  
-> Has some moderate similarities in abilities and platforming.  
+Tunic  
+> Video Game  
+> Is more of an action RPG but its perspective, combat, and controls are very similar to what we want to achieve. The Holy Cross ability that in the game acts as a secret mechanic you discover later on is what inspired the chant ability for unlocking rune doors and secrets.  
 
 Dark Souls (Souls series)  
-> Game  
-> Has a similar system of health, stamina and mana and various weapons with different combos.  
+> Video Game  
+> Has a similar system of health, stamina and mana and various weapons with different combos. The souls series is iconic for its high difficulty curve but great sense of accomplishment when a challenge is overcome.  
 
 ## The Elevator Pitch
 Playing in the microcosm of nature as a special mushroom character capable of absorbing the spores and therefore abilities of other mushrooms, you must explore the vast living natural world and face its inhabitants as you attempt to grow strong enough to face the parasitic infection that threatens the land.
@@ -198,10 +200,34 @@ Tab - Menu
 Movement is handled in all ordinal and cardinal directions and the base movement speed is paced so that you can traverse areas in reasonable time and have a togglable sprint that used to provide a burst of speed at the cost of stamina. The player can additionally jump to clear small obstacles or gaps. While not aiming in a specific direction, the player direction will face the direction it's moving, otherwise it will face the direction aimed. Different abilities gained in a playthrough can adjust or add entirely new movement choices that can change how a player approaches general traversal of the map, parkour, and evading enemies.  
 
 ### Enemies
-Enemies will consist of a variety of real life insects, arthropods, mollusks, crustaceans, small mammals and the not so real infected. Enemies may fight the player by themselves or in groups.  
+Enemies will consist of a variety of real life insects, arthropods, mollusks, crustaceans, small mammals and the not so real infected. Enemies may fight the player by themselves or in groups. Each of the enemies in their respective groups will feature various attack types and attack resistances and weaknesses. The enemies may also feature unique weak point locations on their bodies. The variety of enemies and where they are found depends on the respective regions / biomes but they are in a close enough proximity that contradicts where these creatures may be found in the real world suggesting some strange reason why creatures from wildly different regions in real life would be present in the same area. Some of the enemies may even be previously extinct.  
 
 ### Weapons
-details  
+There are eight different kinds of weapons that can be found throughout a playthrough of which are listed below. Each weapon features different attack patterns and combos as well as charge attacks.  
+
+Sprig Axe  
+> Details  
+
+Stinger Spear
+> Details  
+
+Fang Dagger  
+> Details  
+
+Mandible Sword  
+> Details
+
+Thorn Flail
+> Details
+
+Bee's Knee
+> Details
+
+Beetle Horn Sledge
+> Details
+
+Bombardier Staff
+> Details
 
 ### Abilities
 details  
