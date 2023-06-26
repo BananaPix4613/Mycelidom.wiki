@@ -17,13 +17,12 @@
 ### Targeted platforms
 * PC
 * Xbox One / Series X
-* Playstation 4 / 5
+* PlayStation 4 / 5
 * Nintendo Switch
 
 ### Monetization model (Brief/Document)
 Paid Alpha/Beta/Final  
 Link to monetization document: <Link to Monetization Document>  
-/How do you plan to monetize the game?/  
 
 ## Project Scope (Needs more thought)
 Cost?  
@@ -45,8 +44,6 @@ Team Member Name>
 > /What does he/she do?/  
 > Cost to employ them full time or part time  
 
-/List as many core team members as you need to/  
-
 ### Art Team
 
 Team Member Name
@@ -57,12 +54,11 @@ Team Member Name
 > /What does he/she do?/
 > Cost to employ them full time or part time
 
-/List as many marketing team members as you need to/
-
 Licenses / Hardware / Other Costs Current are all free  
 Total Costs with breakdown  
 
-## Influences (Brief)
+## Influences (Brief)  
+
 Hollow Knight  
 > Video Game  
 > Primary example of what makes a perfect indie metroidvania game. It has a phenomenal story that is never fully explained to the player. The pacing and mechanics of the game make it a very fun experience with the variety of abilities that can be unlocked and charms that can be used. Additionally, Hollow Knight's soul mechanic is very similar to the nutrition mechanic.  
@@ -79,25 +75,30 @@ Dark Souls (Souls series)
 > Video Game  
 > Has a similar system of health, stamina and mana and various weapons with different combos. The souls series is iconic for its high difficulty curve but great sense of accomplishment when a challenge is overcome.  
 
-## The Elevator Pitch
+## The Elevator Pitch  
+
 Playing in the microcosm of nature as a special mushroom character capable of absorbing the spores and therefore abilities of other mushrooms, you must explore the vast living natural world and face its inhabitants as you attempt to grow strong enough to face the parasitic infection that threatens the land.
 
-## Project Description (Brief)
+## Project Description (Brief)  
+
 2-3 paragraphs  
 
-## Project Description (Detailed)
+## Project Description (Detailed)  
+
 4-6 paragraphs  
 
-## What sets this project apart?
+## What sets this project apart?  
+
 * Adaptive enemy AI that responds to your actions as you explore the world.
 * A variety of fungi abilities that work in both exploration and combat.
 * Perspective is ¾ top-down as opposed to most metroidvanias being side scroller platformers.
 * Unique micro setting filled with creatures that exist in real life.
 
-## Core Gameplay Mechanics (Detailed)
+## Core Gameplay Mechanics (Detailed)  
 
-### Core Gameplay Loop
-details  
+### Core Gameplay Loop  
+
+Traverse through regions fighting bosses and enemies and completing NPC quests to unlock new abilities that make said tasks easier and unlock new paths to go and repeat.  
 
 ### Controls
 Xbox  
@@ -197,56 +198,103 @@ Esc - Pause
 Tab - Menu  
 
 ### Movement
+
 Movement is handled in all ordinal and cardinal directions and the base movement speed is paced so that you can traverse areas in reasonable time and have a togglable sprint that used to provide a burst of speed at the cost of stamina. The player can additionally jump to clear small obstacles or gaps. While not aiming in a specific direction, the player direction will face the direction it's moving, otherwise it will face the direction aimed. Different abilities gained in a playthrough can adjust or add entirely new movement choices that can change how a player approaches general traversal of the map, parkour, and evading enemies.  
 
 ### Enemies
-Enemies will consist of a variety of real life insects, arthropods, mollusks, crustaceans, small mammals and the not so real infected. Enemies may fight the player by themselves or in groups. Each of the enemies in their respective groups will feature various attack types and attack resistances and weaknesses. The enemies may also feature unique weak point locations on their bodies. The variety of enemies and where they are found depends on the respective regions / biomes but they are in a close enough proximity that contradicts where these creatures may be found in the real world suggesting some strange reason why creatures from wildly different regions in real life would be present in the same area. Some of the enemies may even be previously extinct.  
+
+Enemies will consist of a variety of real life insects, arthropods, mollusks, crustaceans, small mammals and also infected. Enemies may fight the player by themselves or in groups. Each of the enemies in their respective groups will feature various attack types and attack resistances and weaknesses. The enemies may also feature unique weak point locations on their bodies. The variety of enemies and where they are found depends on the respective regions / biomes but enemies may traverse to locations they are less likely to be found.  
 
 ### Weapons
-There are eight different kinds of weapons that can be found throughout a playthrough of which are listed below. Each weapon features different attack patterns and combos as well as charge attacks.  
 
-Sprig Axe  
-> Details  
+There are eight different kinds of weapons that can be found throughout a playthrough of which are listed below. Each weapon features different attack patterns and combos as well as charge attacks. When weapons are found, they are unlocked in the weapon wheel and can be quick equipped from there. The listed order is the expected / most likely order that players will discover the weapons.  
 
-Stinger Spear
-> Details  
+#### Mandible Sword  
+> Normal: Average speed, medium range attacks that do average damage as narrower side-to-side swipes in front of the player. Completing a combo results in a stab attack that does more damage.  
+> Charge: Charging the attack will result in a wide, powerful swing that does more damage.  
 
-Fang Dagger  
-> Details  
+#### Sprig Axe  
+> Normal: Wide, slow attacks that do average damage as thick side-to-side swipes in front of the player. Completing a combo results in an attack that strikes downward towards the ground.  
+> Charge: Charging the attack will result in a slight leap and a heavy downward attack that does AoE damage.  
 
-Mandible Sword  
-> Details
+#### Stinger Spear
+> Normal: Quick, long and straight attacks that do less than average damage as long jabs in front of the player. Completing a combo results in a lunge attack that slightly propels the player forward.  
+> Charge: Charging the attack will result in a flurry of continuous strikes on a focused point.  
 
-Thorn Flail
-> Details
+#### Bee's Knee
+> Normal: Less than average speed, long range attacks that do average damage as an arrow projectile from in front of the player. There is no combo for the bow.  
+> Charge: Charging the attack will result in a faster arrow projectile that will do much more damage.  
 
-Bee's Knee
-> Details
+#### Fang Dagger  
+> Normal: Fast, short range attacks that do minimal damage as side-to-side swipes in front of the player. There is no combo for the dagger.  
+> Charge: Charging the attack will result in a strike with more forward range that does more damage and inflicts poison.  
 
-Beetle Horn Sledge
-> Details
+#### Beetle Horn Sledge
+> Normal: Slow speed, average range attacks that do high damage as a downward strike that does AoE damage in front of the player. There is no combo for the sledge.  
+> Charge: Charging the attack will result in a heavy downward strike with a greater AoE range and higher damage.  
 
-Bombardier Staff
-> Details
+#### Thorn Flail
+> Normal: Average speed, medium range attacks that do average damage as side-to-side swipes with a ball collision in front of the player. Completing a combo results in a projectile launch where the same ball collision launches in front of the player and returns like a boomerang doing more damage.  
+> Charge: Charging the attack will result in a rotating attack where the ball collision will swing around the player in a circle a few times doing more damage.  
 
-### Abilities
-details  
+#### Bombardier Staff
+> Normal: Quick, average range attacks that do low damage as side-to-side swipes in front of the player. Completing a combo results in a quick jab that explodes outward high damage to the first and closest enemy and slightly less damage to further enemies depending on how far they are from the player.  
+> Charge: Charging the attack will result in launching a projectile a certain distance away that will explode in an AoE attack, doing high damage.  
+
+### Abilities  
+
+#### Key Abilities  
+
+##### Decay  
+> Key Usage: Is used to decay hardwood barriers so they can then be struck with a weapon to break and then progress through them.  
+> Extra: Can be used to poison enemies or destroy any other organic barriers that can be broken by other means.  
+
+##### Growth
+> Key Usage: Is used to raise rooted platforms by growing the roots underneath them or open large doors surrounded by vines.  
+> Extra: Can be used to regrow destroyed / decayed plant things and to grow vines around enemies to trap them and make them stationary.  
+
+##### Dash
+> Key Usage: Is used to launch the player in the facing direction to impact and break destructible barriers.  
+> Extra: Can be used to launch into enemies and deal damage and potentially stun them.  
+
+##### Pull
+> Key Usage: Is used to pull yourself toward stationary objects or pull non-stationary objects toward yourself using vines / roots.  
+> Extra: Can be used to pull enemies towards oneself or, if an enemy has become stationary, pull yourself toward enemies.  
+
+##### Burrow
+> Key Usage: Is used to burrow underneath obstacles where soil or other soft substrate exists on both sides.  
+> Extra: Can be used to burrow under enemies to confuse them and more easily strike weak points if soil or other soft substrate is present.  
+
+#### Optional Abilities  
+
+##### Heal  
+> Usage: When the ability button is held down long enough the player uses a large amount of nutrition to heal a large amount of health.  
 
 ### Systems
-details  
+
+not done yet  
 
 ### AI
+
 Enemies are unique in this game as they have their individual goals whether it be as simple as finding food and water to survive, caring for a colony, or even curiosity. Enemies are not persistent to areas (unless they are specified as doing so) and will wander and move.  
 
+#### Behavior Tree  
+not done yet  
+
+#### Finite State Machine
+not done yet  
+
 ### UI and HUD
-details
+
+not done yet  
 
 ## Story and Gameplay
 
 ### Story (Brief)
+
 summary or TL;DR  
 
 ### Story (Detailed)
+
 Go into as much detail as necessary  
-Spare no detail  
 Combine this with the game mechanics section above  
