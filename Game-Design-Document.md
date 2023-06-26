@@ -101,7 +101,7 @@ Playing in the microcosm of nature as a special mushroom character capable of ab
 Traverse through regions fighting bosses and enemies and completing NPC quests to unlock new abilities that make said tasks easier and unlock new paths to go and repeat.  
 
 ### Controls
-Xbox  
+#### Xbox  
 ![xbox controller](https://github.com/BananaPix4613/Mycelidom/assets/47648503/897c817a-87bc-4d77-8b21-dd1a1dfc91a3)  
 
 A - Jump  
@@ -125,7 +125,7 @@ D-Pad - Chant
 Start - Pause  
 Select - Menu  
 
-PlayStation  
+#### PlayStation  
 ![playstation controller](https://github.com/BananaPix4613/Mycelidom/assets/47648503/36f24e00-af85-4c25-ac0d-7f11490b83a7)  
 
 A (X) - Jump  
@@ -149,7 +149,7 @@ D-Pad - Chant
 Start - Pause  
 Select - Menu  
 
-Switch (Pro)  
+#### Switch (Pro Controller)  
 ![switch controller](https://github.com/BananaPix4613/Mycelidom/assets/47648503/bd92efd5-075a-4336-81ac-80973ac0043b)  
 
 B - Jump  
@@ -173,7 +173,7 @@ D-Pad - Chant
 Button (+) - Pause  
 Button (-) - Menu  
 
-Keyboard  
+#### Keyboard  
 ![keyboard](https://github.com/BananaPix4613/Mycelidom/assets/47648503/b9948b43-733e-4876-85ed-316568483348)  
 
 Space - Jump  
