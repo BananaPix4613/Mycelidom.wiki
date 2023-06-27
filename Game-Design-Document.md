@@ -272,11 +272,17 @@ There are eight different kinds of weapons that can be found throughout a playth
 
 ### Systems
 
-not done yet  
+#### Nutrition
+> Nutrition, or nutrients, is this game's equivalent to a mana system. Nutrients can be gained via killing enemies who, depending on their size or strength, drop a varying amount of nutrients. The player has a maximum cap to how much nutrients they can hold at a time, but this max can be upgraded by finding and using nutrient (green) spore clusters. Nutrients are used for fast travel nodes as listed below or for activating abilities.  
+
+#### Fast Travel and Saving  
+> Fast travel will be handled using specific points called mycelium network interfaces that are represented in-game by a patch of soil littered with mycelium roots. Similar to certain benches in hollow knight being purchasable from a toll, these points can be activated if provided enough nutrients. Also similar to hollow knight's benches, the points will act as save locations. As more distance is travelled from the center of the map the nutrient cost for said points increases considering player progression will result in a higher maximum nutrients that can be held at a time. As for the actual fast travel it is still under consideration if there should be a dynamic nutrition cost depending on the distance between nodes travelled. This might be outweighed due to already having to activate the nodes using nutrients.  
 
 ### AI
 
-Enemies are unique in this game as they have their individual goals whether it be as simple as finding food and water to survive, caring for a colony, or even curiosity. Enemies are not persistent to areas (unless they are specified as doing so) and will wander and move.  
+Enemies are unique in this game as they have individual goals such as finding food and water to survive, caring for a colony, or even curiosity. Enemies are not persistent to areas (unless they are specified as doing so) and will wander and move. Enemies are meant to feel alive almost like the ecosystem simulation that is Rain World. However, the issue here is that Rain World is essentially survival in a simulation while this game is an action-adventure metroidvania. Rain World has the issue where RNG can play a major factor in how a player experiences the game. They can be thrown a really easy situation where threats are minimal and certain useful creatures are where they need to be. Other times a player can immediately be thrown in a life or death situation with an army of hungry lizards and when they need a certain useful creature they're nowhere to be seen. We want to find the balance between having the AI feel alive but at the same time work with the player to provide them a fun yet challenging experience. If you wish to look into how Rain World handles its enemy behavior you can look [here](https://rainworld.miraheze.org/wiki/Behavior).  
+
+When it comes to combat...  
 
 #### Behavior Tree  
 not done yet  
