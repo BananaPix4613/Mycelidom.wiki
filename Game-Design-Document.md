@@ -10,7 +10,7 @@
 
 ## Core Gameplay Mechanics Brief
 * Spore Absorption - spores can be stat upgrade items, charm type upgrades/abilities, or key abilities that can be gained throughout a playthrough.
-* Third-Dimensional Platforming - some key (and optional) abilities can influence movement and how it behaves in vertical platforming.
+* Vertical Platforming - some key (and optional) abilities can influence movement and how it behaves in vertical platforming.
 * Combat - involves various weapons that influence combos, blocking and parrying.
 * Adaptive Ecosystem AI - creatures will respond to your actions and reevaluate their decisions in combat based on your aggressiveness. They will also act like living creatures by hunting for food and water.
 
@@ -98,7 +98,7 @@ Playing in the microcosm of nature as a special mushroom character capable of ab
 
 ### Core Gameplay Loop  
 
-Traverse through regions fighting bosses and enemies and completing NPC quests to unlock new abilities that make said tasks easier and unlock new paths to go and repeat.  
+Traverse through regions fighting bosses and enemies and completing NPC quests to unlock new abilities that make said tasks easier and unlock new paths.  
 
 ### Controls
 #### Xbox  
@@ -242,6 +242,8 @@ There are eight different kinds of weapons that can be found throughout a playth
 > Charge: Charging the attack will result in launching a projectile a certain distance away that will explode in an AoE attack, doing high damage.  
 
 ### Abilities  
+
+Abilities are one of the key components in this game and what make it a metroidvania to begin with. The abilities are unlocked by beating bosses, completing NPC quests, completing challenges, or just finding them. There are three different categories of abilities that can be gained: key abilities, extra abilities, and passive abilities. Abilities can be bound to any of the three ability buttons and can be activated / used when pressing the associated button in game with the exception of passive abilities which are always active and do not require pressing the button but only work when assigned to a button.
 
 #### Key Abilities  
 
