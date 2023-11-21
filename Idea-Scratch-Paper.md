@@ -1,0 +1,5 @@
+Replace different pre-defined weapons with collectible genetic samples that can be interchanged or spliced between gene slots to customize your arm makeup (aka your weapon).
+Replace buttons so that (for controllers at least) A is conditionally swapped between jumping and interacting, and B is for dodging. Change R1 to light attack and R2 to heavy attack. L1 to block/parry and L2 for a special of some sort.
+Certain enemies could also have sectional damage to body parts like legs or their heads. This could change specific behavior or movement when a body part is broken or even allow critical damage to particular parts. This kind of mechanic would only apply to larger enemies. Breaking specific parts could also cause certain items to drop.
+Also, want to add collectible resource nodes to the environment and have enemies drop items to be able to craft consumables or even for specific NPC interactions or equipment(?) - might not work well with the genetic system.
+For the setting, I'm going for a more heavily evolved post-humanity Earth where the environment is very different from our own and changed to adapt to some significant extinction event, perhaps.
