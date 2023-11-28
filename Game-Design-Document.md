@@ -1,17 +1,17 @@
 # Overview
 ## Theme / Setting / Genre
-¾ Perspective Action-Adventure Metroidvania in a series of natural biomes on a macroscopic scale
+This game is a 2.5D action-adventure souls-like taking place on Earth 600 million years in the future. Due to increased heat and diminishing carbon dioxide, nearly all plants and mammals are extinct. Humanity is long gone, and their only child, a forgotten genetic creation millions of years in the making, has just achieved sapience. The main theme of the game is perseverance.
 
 ## Design Pillars
 * Exploration - The world is expansive to give the player something new to discover around every corner of every region. The player is never told explicitly where to go. The player's own exploration and discovery of the land and new abilities will guide the player through the game.
-* Choice - The player is given increasing variety and options for how they take on challenges throughout the progress of the game. There is no single solution to a combat encounter and puzzles may have multiple solutions.
-* Reactive World - The inhabitants of this world have goals outside the control of the player and pursue them regardless of the player's actions. If the player gets in the way of those goals, the inhabitants will take action. Additionally, non-player characters aren't simply there for conversation and running shops, they respond to your accomplishments and have goals of their own.
-* Engaging and Immersive Story - The story is never explicitly told to the player in full, keeping the player in the dark just enough to pique their interest. The player will passively gain enough knowledge to understand a surface understanding but the player may seek more information through NPC conversation, journal entries or witness environmental story telling. Through this they can discover just how involved with the story they really are.
+* Choice - The player is given increasing options for taking on challenges throughout the game's progress. No single solution to a combat encounter, and puzzles may have multiple solutions.
+* Reactive World - The inhabitants of this world have goals outside the player's control and pursue them regardless of the player's actions. The inhabitants will take action if the player gets in the way of those goals. Additionally, non-player characters aren't simply there for conversation and running shops; they respond to your accomplishments and have their own goals.
+* Engaging and Immersive Story - The story is never explicitly told to the player in full, keeping them in the dark just enough to pique their interest. The player will passively gain enough knowledge to understand a surface understanding but may seek more information through NPC conversation, journal entries, or witness environmental storytelling. Through this, they can discover how involved they are with the story.
 
 ## Core Gameplay Mechanics Brief
 * Spore Absorption - spores can be stat upgrade items, charm type upgrades/abilities, or key abilities that can be gained throughout a playthrough.
 * Vertical Platforming - some key (and optional) abilities can influence movement and how it behaves in vertical platforming.
-* Combat - involves various weapons that influence combos, blocking and parrying.
+* Combat - involves various weapons influencing combos, blocking, and parrying.
 * Adaptive Ecosystem AI - creatures will respond to your actions and reevaluate their decisions in combat based on your aggressiveness. They will also act like living creatures by hunting for food and water.
 
 ### Targeted platforms
